@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Now | Elegance Flower</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* 🌸 Navbar */
+    header {
+      background: linear-gradient(to right, #a8edea, #fed6e3);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #2e2e2e;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      padding: 8px 14px;
+      border-radius: 20px;
+    }
+
+    nav ul li a:hover {
+      background: linear-gradient(to right, #a8edea, #fed6e3);
+      color: #000;
+      box-shadow: 0 0 8px rgba(0,0,0,0.15);
+    }
+
+    /* 🌼 Order Section */
+    .order-section {
+      max-width: 600px;
+      margin: 60px auto;
+      background-color: #fff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .order-section h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #e75480;
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    form input:focus, form select:focus, form textarea:focus {
+      border-color: #e75480;
+      box-shadow: 0 0 8px rgba(231, 84, 128, 0.2);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #e75480;
+      border: none;
+      border-radius: 25px;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff8fb1;
+    }
+
+    /* 🌸 Footer */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: linear-gradient(to right, #a8edea, #fed6e3);
+      color: #333;
+      font-size: 0.95rem;
+      font-weight: 500;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+      margin-top: 60px;
+    }
+
+    footer a {
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 6px;
+    }
+
+    footer a:hover {
+      color: #e75480;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🌸 Navbar -->
+  <header>
+    <h1>Elegance Flower 🌷</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🌼 Order Form -->
+  <section class="order-section">
+    <h2>Place Your Order 💐</h2>
+
+    <form id="orderForm" action="https://formsubmit.co/e4e2c9a34659d3f1852dd0a90420d41f" method="POST">
+      <!-- hidden settings -->
+      <input type="hidden" name="_next" value="https://hareemzahid909-ai.github.io/submit.html">
+      <input type="hidden" name="_captcha" value="false">
+
+      <!-- user inputs -->
+      <input type="text" id="name" name="name" placeholder="Full Name" required>
+      <input type="email" id="email" name="email" placeholder="Email Address" required>
+      <input type="text" id="address" name="address" placeholder="Address" required>
+      <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
+      <textarea id="message" name="message" placeholder="Message (optional)"></textarea>
+
+      <button type="submit">Place Order</button>
+    </form>
+  </section>
+
+  <!-- 🌸 Footer -->
+  <footer>
+    © 2025 <strong>Elegance Flower</strong> | Blooming Happiness 🌸  
+    <br>
+    Follow us on <a href="#">Instagram</a> • <a href="#">Facebook</a> • <a href="#">Pinterest</a>
+  </footer>
+
+  <!-- 💐 Validation Script -->
+  <script>
+    document.getElementById("orderForm").addEventListener("submit", function(e) {
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+
+      // Name validation
+      if (name.length < 3) {
+        alert("❌ Name must be at least 3 letters long.");
+        e.preventDefault();
+        return;
+      }
+
+      // Email validation
+      const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (!emailPattern.test(email)) {
+        alert("❌ Please enter a valid email address.");
+        e.preventDefault();
+        return;
+      }
+
+      alert("✅ Order placed successfully! Redirecting...");
+    });
+  </script>
+
+</body>
+</html>

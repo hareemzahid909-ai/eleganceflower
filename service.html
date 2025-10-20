@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Elegance Flower</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* 🌸 Navbar */
+    header {
+      background: linear-gradient(to right, #a8edea, #fed6e3);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #2e2e2e;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      padding: 8px 14px;
+      border-radius: 20px;
+    }
+
+    nav ul li a:hover {
+      background: linear-gradient(to right, #a8edea, #fed6e3);
+      color: #000;
+      box-shadow: 0 0 8px rgba(0,0,0,0.15);
+    }
+
+    /* 🌼 Services Section */
+    .services {
+      padding: 80px 100px;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 2.2rem;
+      color: #e75480;
+      margin-bottom: 40px;
+    }
+
+    .service-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 25px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      color: #e75480;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .service-card p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* 🌸 Footer */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: linear-gradient(to right, #a8edea, #fed6e3);
+      color: #333;
+      font-size: 0.95rem;
+      font-weight: 500;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+      margin-top: 80px;
+    }
+
+    footer a {
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 6px;
+    }
+
+    footer a:hover {
+      color: #e75480;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🌸 Navbar -->
+  <header>
+    <h1>Elegance Flower 🌷</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html" style="color:#e75480;">Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🌼 Services Section -->
+  <section class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+      <div class="service-card">
+        <img src="https://bloomsflowersdubai.com/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-23-at-8.07.28-PM.jpeg" alt="Wedding Bouquets">
+        <h3>Wedding Bouquets</h3>
+        <p>Elegant floral designs for your big day — from bridal bouquets to complete wedding decor arrangements.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://i.pinimg.com/236x/4a/50/6b/4a506ba06f68b98aca885023d0b4a6bc.jpg" alt="Event Decoration">
+        <h3>Event Decoration</h3>
+        <p>Transform your venue into a floral wonderland for birthdays, anniversaries, and corporate events.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhWOXXVjCUxrMKoh1SFYll_JBut1SsAOJkvyvCnUpOABMtngZVoP9Ls_C6ALYhNBadDI&usqp=CAU" alt="Flower Delivery">
+        <h3>Same-Day Delivery</h3>
+        <p>Deliver fresh flowers to your loved ones with love and care — beautifully wrapped and perfectly timed.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://lovemelovemenotfloristry.com/cdn/shop/files/IMG_6588.heic?v=1737778675&width=1946" alt="Custom Bouquets">
+        <h3>Custom Bouquets</h3>
+        <p>Personalize your bouquet with your favorite flowers, colors, and wrapping for a truly unique gift.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌸 Footer -->
+  <footer>
+    © 2025 <strong>Elegance Flower</strong> | Crafted with 💖 for flower lovers  
+    <br>
+    Follow us on <a href="#">Instagram</a> • <a href="#">Facebook</a> • <a href="#">Pinterest</a>
+  </footer>
+
+</body>
+</html>
